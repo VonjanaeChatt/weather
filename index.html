@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>Weather</title>
+  <style>
+    .current-city {color: rgb(203, 62, 255);
+
+    }
+    .Middle { text-align: center; }
+    li { list-style: none; line-height: 50px; padding: 15px; }
+    li:hover { background-color: #f18abc; }
+    button { border-radius: 2em; }
+    .search { background-color: pink;}
+  </style>
+</head>
+<body>
+
+  <div class="Middle"><span class="sun">&#x2600;</span></div>
+
+  <form id="search-form" >
+    <input class="search" type="text" placeholder="Enter a city..." id="search-input" autocomplete="off" autofocus />
+    <input type="submit" value="Search" />
+  </form>
+
+  <ul>
+    <li class="Middle">
+      <h1 class="current-city" >Currently 68° in Cupertino</h1>
+    </li>
+    <li class="Middle">
+      <h2 id="current-temp"><span style="font-weight: lighter">L:55°/</span><strong>H:83°</strong></h2>
+      <h2 id="current-date-time"></h2>
+    </li>
+  </ul>
+
+  <div class="Middle">
+    <h6>Coded by Vonjanae Chatt</h6>
+  </div>
+
+  <script src="https://unpkg.com/axios@1.13.2/dist/axios.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
